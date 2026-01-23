@@ -33,6 +33,6 @@ struct HomeHorizontalSection: View {
     
 }
 
-//#Preview {
-//    HomeHorizontalSection(title: "Popular", movies: Mo.popular)
-//}
+#Preview {
+    HomeHorizontalSection(title: "Anything Movie", movies: Movie.dummyList)
+}

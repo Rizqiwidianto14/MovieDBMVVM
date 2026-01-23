@@ -12,16 +12,12 @@ struct DetailScreenView: View {
     let movieId: Int
     @StateObject private var viewModel: DetailScreenViewModel
 
-    // MARK: - Init
-
     init(movieId: Int) {
         self.movieId = movieId
         _viewModel = StateObject(
             wrappedValue: DetailScreenViewModel(movieId: movieId)
         )
     }
-
-    // MARK: - Body
 
     var body: some View {
         ScrollView {
@@ -34,8 +30,6 @@ struct DetailScreenView: View {
             await viewModel.load()
         }
     }
-
-    // MARK: - Content
 
     @ViewBuilder
     private var content: some View {
@@ -53,8 +47,6 @@ struct DetailScreenView: View {
             EmptyView()
         }
     }
-
-    // MARK: - Movie Content
 
     private func movieContent(_ movie: Movie) -> some View {
         VStack(alignment: .leading, spacing: 20) {
@@ -127,5 +119,9 @@ struct DetailScreenView: View {
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .padding(.top, 80)
     }
+}
+
+#Preview {
+    DetailScreenView(movieId: Movie.dummyList.first?.id ?? 0)
 }
 

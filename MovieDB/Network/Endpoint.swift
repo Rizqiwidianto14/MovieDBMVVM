@@ -31,10 +31,10 @@ extension MovieEndpoint {
 
     var url: URL? {
         var components = URLComponents(
-            string: MovieConstants.baseURL + path
+            string: MovieDBConstants.baseURL + path
         )
         components?.queryItems = [
-            URLQueryItem(name: "api_key", value: MovieConstants.apiKey)
+            URLQueryItem(name: "api_key", value: MovieDBConstants.apiKey)
         ]
         return components?.url
     }

@@ -41,20 +41,22 @@ struct HomeScreenView: View {
                         .padding(.leading)
 
                         HomeHorizontalSection(
-                            title: "Now Playing",
+                            title: CategorizeConstants.nowPlaying,
                             movies: viewModel.nowPlaying
                         )
 
                         HomeHorizontalSection(
-                            title: "Popular",
+                            title: CategorizeConstants.popular,
                             movies: viewModel.popular
                         )
+                        
                         HomeHorizontalSection(
-                            title: "Top Rated",
+                            title: CategorizeConstants.topRated,
                             movies: viewModel.topRated
                         )
+                        
                         HomeHorizontalSection(
-                            title: "Popular",
+                            title: CategorizeConstants.upcoming,
                             movies: viewModel.upcoming
                         )
                     }

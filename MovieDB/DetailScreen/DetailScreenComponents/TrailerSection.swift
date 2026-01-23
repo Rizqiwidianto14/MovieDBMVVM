@@ -23,7 +23,7 @@ struct TrailerSection: View {
             }
             Button {
                 if let key = trailerKey {
-                    openURL(URL(string: "https://www.youtube.com/watch?v=\(key)")!)
+                    openURL(URL(string: YoutubeConstant.baseURL + "\(key)")!)
                 }
             } label: {
                 Image(systemName: "play.circle.fill")
@@ -34,4 +34,8 @@ struct TrailerSection: View {
         .frame(height: 220)
         .clipped()
     }
+}
+
+#Preview {
+    TrailerSection(posterURL: Movie.dummyList.first?.posterURL, trailerKey: "SUXWAEX2jlg")
 }
