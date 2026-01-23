@@ -15,7 +15,7 @@ struct DetailScreenView: View {
     init(movieId: Int) {
         self.movieId = movieId
         _viewModel = StateObject(
-            wrappedValue: DetailScreenViewModel(movieId: movieId)
+            wrappedValue: DetailScreenViewModel(movieId: movieId, service: MovieService())
         )
     }
 

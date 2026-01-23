@@ -21,7 +21,7 @@ final class DetailScreenViewModel: ObservableObject {
 
     init(
         movieId: Int,
-        service: MovieService = MovieService()
+        service: MovieService
     ) {
         self.movieId = movieId
         self.service = service
